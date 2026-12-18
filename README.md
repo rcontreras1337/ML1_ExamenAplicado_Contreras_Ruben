@@ -64,7 +64,7 @@ concentran el 55 % del error cuadrático.
 
 ## Video
 
-Enlace al video de presentación (máx. 8 minutos): **pendiente de publicar**
+Enlace al video de presentación (máx. 8 minutos): <https://drive.google.com/file/d/1D1Dx3pkDM1EsutkxOSmGxGZgGBsmYslu/view?usp=sharing>
 
 ## Cómo reproducir el análisis
 
